@@ -1,0 +1,45 @@
+Alibaba Cloud, Tencent Cloud, Cloudflare, Huawei, Baidu Cloud, Volcengine and IBM icons from Lobe Icons
+https://github.com/lobehub/lobe-icons
+
+MIT License
+
+Copyright (c) 2023 LobeHub
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+GoDaddy, Namecheap, Porkbun, NameSilo, Vercel, Spaceship and Gcore from Simple Icons, CC0 1.0
+https://github.com/simple-icons/simple-icons
+https://creativecommons.org/publicdomain/zero/1.0/
+Brand names and logos belong to their respective owners.
+
+Provider marks and site icons used to identify supported services
+DNSPod · https://www.dnspod.cn/
+Dynadot · https://www.dynadot.com/media-resources (site icon via Google Favicons)
+dynv6 · https://dynv6.com/favicon.ico
+DNS.LA · https://www.dns.la/favicon.ico
+Now.cn · https://cdn.nowcdn.cn/static/header/logo.svg (symbol)
+EraNet · https://www.eranet.com/favicon.ico
+Tnet.hk · https://www.tnet.hk/favicon.ico
+EdgeOne · https://edgeone.ai/128.png
+Name.com · https://www.name.com/favicon.ico
+Rainyun · https://www.rainyun.com/favicon.ico
+ClouDNS · https://www.cloudns.net/favicon.ico
+deSEC · https://desec.io/favicon.svg
+HiPM DNSMgr · HiDNS logo from HiPM-Tech, unmodified SVG
+https://github.com/HiPM-Tech/HiDNS/blob/1774844a78599e003f7f10af944e733187d3e257/client/public/logo.svg
+HiDNS project license · GNU GPL v3, see HiDNS-LICENSE.txt

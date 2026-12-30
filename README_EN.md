@@ -4,6 +4,8 @@
 
 [中文](https://github.com/jeessy2/ddns-go/blob/master/README.md) | English
 
+[Website](https://9876000.xyz/en) · [Documentation](https://9876000.xyz/en/docs) · [DNS providers](https://9876000.xyz/en/docs/providers) · [FAQ](https://9876000.xyz/en/docs/faq)
+
 Automatically obtain your public IPv4 or IPv6 address and resolve it to the corresponding domain name service.
 
 - [DDNS-GO](#ddns-go)
@@ -17,8 +19,8 @@ Automatically obtain your public IPv4 or IPv6 address and resolve it to the corr
 ## Features
 
 - Support Mac, Windows, Linux system, support ARM, x86, RISC-V architecture
-- Support domain service providers `Aliyun` `Aliyun ESA` `Tencent` `Dnspod` `Cloudflare` `Huawei` `Callback` `Baidu` `Porkbun` `GoDaddy` `Namecheap` `NameSilo` `Dynadot` `DNSLA` `Nowcn` `Eranet` `Gcore` `EdgeOne` `IBM NS1 Connect` `Rainyun` `deSEC`
-- Support interface / netcard / command to get IP
+- [Supported DNS providers and setup guides](https://9876000.xyz/en/docs/providers) include Aliyun, Tencent Cloud, Cloudflare and Huawei Cloud. Use [Callback](https://9876000.xyz/en/docs/callback) for a custom HTTP API.
+- Get your IP address from a web API, network interface or [command](https://9876000.xyz/en/docs/ip#command)
 - Support running as a service
 - Default interval is 5 minutes
 - Support configuring multiple DNS service providers at the same time
@@ -28,7 +30,7 @@ Automatically obtain your public IPv4 or IPv6 address and resolve it to the corr
 - In the web page, you can quickly view the latest 50 logs
 - Support Webhook notification
 - Support TTL
-- Support for some domain service providers to pass [custom parameters](https://github.com/jeessy2/ddns-go/wiki/传递自定义参数) to achieve multi-IP and other functions
+- Support for some domain service providers to pass [custom parameters](https://9876000.xyz/en/docs/configuration#parameters) to achieve multi-IP and other functions
 
 > [!NOTE]
 > If you enable public network access, it is recommended to use Nginx and other reverse proxy software to enable HTTPS access to ensure security.
@@ -166,3 +168,5 @@ Automatically obtain your public IPv4 or IPv6 address and resolve it to the corr
 ## Web interfaces
 
 ![screenshots](https://raw.githubusercontent.com/jeessy2/ddns-go/master/ddns-web.png)
+
+[Provider icon credits and licenses](https://github.com/jeessy2/ddns-go/blob/master/static/NOTICE.txt) are also available at `/static/NOTICE.txt` on your own instance.
